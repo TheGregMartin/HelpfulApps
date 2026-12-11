@@ -94,7 +94,7 @@ function updateFeedback() {
   else if (!locked) feedback.textContent = invalid
     ? `The percentages total ${total}%. They must total 100% to confirm.`
     : validationAttempted ? 'Total: 100%. Tap “Confirm current PPGP” to lock your profile.'
-    : 'Match the columns to your PPGP mat, by tapping and dragging each column to the desired value.\n\nWhen you’re finished, tap “Confirm current PPGP”.';
+    : 'Match the columns to your PPGP mat, by tapping and dragging each column to the desired value, and clicking the “Scores must always be different” box if appropriate.\n\nWhen you’re finished, tap “Confirm current PPGP”.';
   else if (showConfirmation) {
     const offsets = values.map(value => Math.abs(value - 25));
     const ego = offsets.reduce((sum, offset) => sum + offset, 0);
